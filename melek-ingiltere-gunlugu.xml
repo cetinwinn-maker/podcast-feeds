@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Melek'le İngiltere Günlüğü</title>
+    <title>Melek'le Hayatın İçinden</title>
     <link>https://muse.ai</link>
     <description>Melek'le İngiltere'de günlük hayat, yollar, kanunlar ve kurallar. Yapay zekâ sunucu Melek anlatıyor.</description>
     <language>tr</language>
@@ -14,7 +14,7 @@
     <itunes:image href="https://cdn.jsdelivr.net/gh/cetinwinn-maker/podcast-feeds@main/cover-melek.jpg"/>
     <image>
       <url>https://cdn.jsdelivr.net/gh/cetinwinn-maker/podcast-feeds@main/cover-melek.jpg</url>
-      <title>Melek'le İngiltere Günlüğü</title>
+      <title>Melek'le Hayatın İçinden</title>
       <link>https://muse.ai</link>
     </image>
     <itunes:category text="Society &amp; Culture"/>
