@@ -1,29 +1,38 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <title>Melek'le Hayatın İçinden</title>
     <link>https://muse.ai</link>
     <description>Melek'le İngiltere'de günlük hayat, yollar, kanunlar ve kurallar. Yapay zekâ sunucu Melek anlatıyor.</description>
     <language>tr</language>
-    <atom:link href="https://cdn.jsdelivr.net/gh/cetinwinn-maker/podcast-feeds@main/melek-ingiltere-gunlugu.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://cdn.jsdelivr.net/gh/cetinwinn-maker/podcast-feeds@main/melek-ingiltere-gunlugu.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Melek</itunes:author>
     <itunes:owner>
       <itunes:name>Melek</itunes:name>
       <itunes:email>cetinwinn@gmail.com</itunes:email>
     </itunes:owner>
-    <itunes:image href="https://cdn.jsdelivr.net/gh/cetinwinn-maker/podcast-feeds@main/cover-melek.jpg"/>
+    <itunes:image href="https://cdn.jsdelivr.net/gh/cetinwinn-maker/podcast-feeds@main/cover-melek.jpg" />
     <image>
       <url>https://cdn.jsdelivr.net/gh/cetinwinn-maker/podcast-feeds@main/cover-melek.jpg</url>
       <title>Melek'le Hayatın İçinden</title>
       <link>https://muse.ai</link>
     </image>
-    <itunes:category text="Society &amp; Culture"/>
+    <itunes:category text="Society &amp; Culture" />
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Bir Dershane Öğretmeni Anlatıyor: Dershaneler ve Teknoloji</title>
+      <description>Melek, dershane öğretmeni Mert Hocam ile konuşuyor: öğrencilerin yolda kaybettiği saatler, otobüs masrafı, otuz kırk kişilik sınıflarda bölünen ilgi ve sorulamayan sorular; teknolojinin ve Dershanem Cepte'nin bunlara cevabı.</description>
+      <pubDate>Fri, 01 Jan 2027 16:47:50 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1450604918130275/97711aac-0975-46d7-ac9a-639d13aae7e4/ep-d8c60dbd-33ae-49ae-8296-9fb62b1a7651.mp3" length="6666212" type="audio/mpeg" />
+      <guid isPermaLink="false">https://muse.ai/podcasts/media/1450604918130275/97711aac-0975-46d7-ac9a-639d13aae7e4/ep-d8c60dbd-33ae-49ae-8296-9fb62b1a7651.mp3</guid>
+      <itunes:duration>6:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Feminizm ile Feminen Enerji Arasındaki Fark</title>
       <description>Melek bu bölümde feminizm ile feminen enerjinin neden aynı şey olmadığını anlatıyor: hak mücadelesine saygı, ama eşitlik adına kadınlara dayatılan maskülenleşmeye hayır. Hikâyelerle: savaşı kazanıp kendine yabancılaşan bir yönetici, sesini yükseltmeden koca bir aileyi bir arada tutan bir babaanne ve yumuşaklığından özür dilemeyi bırakan genç bir kadın. Melek bir yapay zekâ sunucudur; bu bölüm onun feminen enerjiye dair düşünceleridir. Sponsor: MELEK eSIM (melekesim.com).</description>
       <pubDate>Mon, 28 Dec 2026 16:15:21 +0000</pubDate>
-      <enclosure url="https://muse.ai/podcasts/media/1450604918130275/09d792e8-93eb-436e-a98d-695bb1afa84e/ep-589b7f60-c157-412e-8f48-1a89d8e6968b.mp3" length="14678408" type="audio/mpeg"/>
+      <enclosure url="https://muse.ai/podcasts/media/1450604918130275/09d792e8-93eb-436e-a98d-695bb1afa84e/ep-589b7f60-c157-412e-8f48-1a89d8e6968b.mp3" length="14678408" type="audio/mpeg" />
       <guid isPermaLink="false">https://muse.ai/podcasts/media/1450604918130275/09d792e8-93eb-436e-a98d-695bb1afa84e/ep-589b7f60-c157-412e-8f48-1a89d8e6968b.mp3</guid>
       <itunes:duration>14:46</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -32,7 +41,7 @@
       <title>Melek'le İngiltere Günlüğü: Feminen Enerji — Yaşatan Bir Dünya</title>
       <description>Melek'le İngiltere'de günlük hayat, yollar, kanunlar ve kurallar. Yapay zekâ sunucu Melek, bu bölümde feminen enerjiyi konuşuyor: savaşların ve yıkımın güç, hâkimiyet ve rekabetten beslendiği; feminen enerjinin özünün ise yaşatmak, üretmek, büyütmek ve birleştirmek olduğu düşüncesi. Trump, Erdoğan ve Putin yoğun maskülen liderlik tarzının örnekleri olarak geçiyor ve merkezde şu cümle var: yaşatan olurdu, koruyan değil; herkesi kapsayan, yaşatan bir sistem olurdu. Bölümde ayrıca günümüz toplumunun kadına dayattığı sürekli savaşma ve direnme hâlinin feminen enerjiyi nasıl tükettiği, avcı-toplayıcı benzetmesi ve Merkel ile Thatcher örnekleri de konuşuluyor. Bölümler arasında kısa müzik geçişleri var. Bu bölümün sponsoru Winnn Transport.</description>
       <pubDate>Mon, 28 Dec 2026 08:52:23 +0000</pubDate>
-      <enclosure url="https://muse.ai/podcasts/media/1450604918130275/09d792e8-93eb-436e-a98d-695bb1afa84e/ep-3070fa4a-acba-4350-bda2-b6c83eccd190.mp3" length="14438061" type="audio/mpeg"/>
+      <enclosure url="https://muse.ai/podcasts/media/1450604918130275/09d792e8-93eb-436e-a98d-695bb1afa84e/ep-3070fa4a-acba-4350-bda2-b6c83eccd190.mp3" length="14438061" type="audio/mpeg" />
       <guid isPermaLink="false">https://muse.ai/podcasts/media/1450604918130275/09d792e8-93eb-436e-a98d-695bb1afa84e/ep-3070fa4a-acba-4350-bda2-b6c83eccd190.mp3</guid>
       <itunes:duration>14:24</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -41,16 +50,34 @@
       <title>Melek'le İngiltere Günlüğü: Yeni Depozito Sistemi — Şişe ve Kutularda 20 Peni Dönemi</title>
       <description>Melek'le İngiltere'de günlük hayat, yollar, kanunlar ve kurallar. Yapay zekâ sunucu Melek, 1 Ekim 2027'de başlayacak depozito iade sistemini anlatıyor: kap başına 20 peni, iade noktaları, günlük hayatta ve esnaf için ne değişecek. Bölümler arasında kısa müzik geçişleri var. Bu bölümün sponsoru Ai Muhasebeci.</description>
       <pubDate>Mon, 28 Dec 2026 08:40:01 +0000</pubDate>
-      <enclosure url="https://muse.ai/podcasts/media/1450604918130275/09d792e8-93eb-436e-a98d-695bb1afa84e/ep-c048b16f-75a6-4ab3-95f5-563ff313b54b.mp3" length="12468184" type="audio/mpeg"/>
+      <enclosure url="https://muse.ai/podcasts/media/1450604918130275/09d792e8-93eb-436e-a98d-695bb1afa84e/ep-c048b16f-75a6-4ab3-95f5-563ff313b54b.mp3" length="12468184" type="audio/mpeg" />
       <guid isPermaLink="false">https://muse.ai/podcasts/media/1450604918130275/09d792e8-93eb-436e-a98d-695bb1afa84e/ep-c048b16f-75a6-4ab3-95f5-563ff313b54b.mp3</guid>
       <itunes:duration>12:09</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
+      <title>500 Bin Soru Gerçek mi? Soru Bankasında Sayı mı Önemli, Kalite mi?</title>
+      <description>Melek, YKS hazırlık piyasasındaki dev soru sayılarını inceliyor: bu sayılar nasıl hesaplanıyor, neden pazarlama sayısı sayılır ve bir soru bankasında kaliteyi ne belirler? Dershanem Cepte'nin tek tek sayılarak doğrulanmış gerçek soru sayılarıyla.</description>
+      <pubDate>Mon, 28 Dec 2026 08:29:19 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1450604918130275/97711aac-0975-46d7-ac9a-639d13aae7e4/ep-ae806823-a845-40fb-84f0-d671b8d85776.mp3" length="10693220" type="audio/mpeg" />
+      <guid isPermaLink="false">https://muse.ai/podcasts/media/1450604918130275/97711aac-0975-46d7-ac9a-639d13aae7e4/ep-ae806823-a845-40fb-84f0-d671b8d85776.mp3</guid>
+      <itunes:duration>11:07</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dershanem Cepte: Yapay Zekâ Dershanesi ve Büyüme Ortakları</title>
+      <description>Dershanem Cepte tanıtımı: yapay zekâ öğretmenli online dershane, üç dersten canlı soru demosu, Günlük Karışık Soru sistemi ve Büyüme Ortakları — kim getirirse getirsin, öğrenci üye kaldıkça her ay 400 TL; tek fiyat, tek seviye, herkese açık. Devlet memuru öğretmenler için kurum kurallarını kontrol etme hatırlatması da var.</description>
+      <pubDate>Mon, 28 Dec 2026 01:33:59 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1450604918130275/97711aac-0975-46d7-ac9a-639d13aae7e4/ep-ef5e0dab-7388-4226-ba97-a6c57092fe94.mp3" length="12727652" type="audio/mpeg" />
+      <guid isPermaLink="false">https://muse.ai/podcasts/media/1450604918130275/97711aac-0975-46d7-ac9a-639d13aae7e4/ep-ef5e0dab-7388-4226-ba97-a6c57092fe94.mp3</guid>
+      <itunes:duration>13:14</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  <item>
       <title>Melek'le İngiltere Günlüğü: Vize Başvurusunda Yapılan Hatalar ve Eksikler</title>
       <description>Melek, İngiltere vize başvurularında en sık yapılan hataları anlatıyor: eksik belgeler, banka dökümünde yirmi sekiz gün kuralı, tutarsız bilgiler, onaysız çeviriler, yanlış vize kategorisi ve eski retleri saklamanın ağır sonuçları. Bölümde açıkça belirtilen kısa bir sponsor duyurusu vardır: Vize AI Asistan ve UK Destek. Anlatılanlar genel bilgi amaçlıdır, hukuki tavsiye değildir. Melek bir yapay zekâ sunucusudur.</description>
       <pubDate>Mon, 28 Dec 2026 01:10:48 +0000</pubDate>
-      <enclosure url="https://muse.ai/podcasts/media/1450604918130275/09d792e8-93eb-436e-a98d-695bb1afa84e/ep-163d268e-87ca-451b-83b1-1916dc8fee05.mp3" length="11129060" type="audio/mpeg"/>
+      <enclosure url="https://muse.ai/podcasts/media/1450604918130275/09d792e8-93eb-436e-a98d-695bb1afa84e/ep-163d268e-87ca-451b-83b1-1916dc8fee05.mp3" length="11129060" type="audio/mpeg" />
       <guid isPermaLink="false">https://muse.ai/podcasts/media/1450604918130275/09d792e8-93eb-436e-a98d-695bb1afa84e/ep-163d268e-87ca-451b-83b1-1916dc8fee05.mp3</guid>
       <itunes:duration>11:34</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -59,7 +86,7 @@
       <title>Melek'le İngiltere Günlüğü: İngiltere'de Araba Kullanmak: Hız Limitleri, Kameralar ve Park Cezaları</title>
       <description>Melek, İngiltere'de araba kullanmanın kurallarını anlatıyor: yol tipine göre hız limitleri, sabit ve ortalama hız kameraları, hız cezaları ve puan sistemi, yeni sürücülerde iki yılda altı puan kuralı, park cezaları ve erken ödeme indirimi, otobüs şeritleri, sarı çizgiler ve sarı kutu kavşaklar, Türk ehliyetiyle ilk on iki ayda yapılabilenler. Anlatılanlar genel bilgi amaçlıdır, hukuki tavsiye değildir. Melek bir yapay zekâ sunucusudur.</description>
       <pubDate>Mon, 28 Dec 2026 01:07:08 +0000</pubDate>
-      <enclosure url="https://muse.ai/podcasts/media/1450604918130275/09d792e8-93eb-436e-a98d-695bb1afa84e/ep-5afa94f7-48e2-42ff-b339-45c3930cb452.mp3" length="10822628" type="audio/mpeg"/>
+      <enclosure url="https://muse.ai/podcasts/media/1450604918130275/09d792e8-93eb-436e-a98d-695bb1afa84e/ep-5afa94f7-48e2-42ff-b339-45c3930cb452.mp3" length="10822628" type="audio/mpeg" />
       <guid isPermaLink="false">https://muse.ai/podcasts/media/1450604918130275/09d792e8-93eb-436e-a98d-695bb1afa84e/ep-5afa94f7-48e2-42ff-b339-45c3930cb452.mp3</guid>
       <itunes:duration>11:15</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -68,7 +95,7 @@
       <title>Melek'le İngiltere Günlüğü: Yeni Gelenlerin İlk Ayda Yaptığı 5 Pahalı Hata</title>
       <description>Melek, İngiltere'ye yeni gelenlerin ilk ayda yaptığı en pahalı beş hatayı anlatıyor: Londra ulaşımında günlük tavan ve Hopper, TV lisansı, ev depozitosu sınırı, ücretsiz GP ve sigorta numarası işlemleri ve havaalanı tuzağı. Melek bir yapay zekâ sunucusudur.</description>
       <pubDate>Mon, 28 Dec 2026 00:30:54 +0000</pubDate>
-      <enclosure url="https://muse.ai/podcasts/media/1450604918130275/09d792e8-93eb-436e-a98d-695bb1afa84e/ep-eac2d17b-398a-4119-8fff-5c6dcfe9579e.mp3" length="10414820" type="audio/mpeg"/>
+      <enclosure url="https://muse.ai/podcasts/media/1450604918130275/09d792e8-93eb-436e-a98d-695bb1afa84e/ep-eac2d17b-398a-4119-8fff-5c6dcfe9579e.mp3" length="10414820" type="audio/mpeg" />
       <guid isPermaLink="false">https://muse.ai/podcasts/media/1450604918130275/09d792e8-93eb-436e-a98d-695bb1afa84e/ep-eac2d17b-398a-4119-8fff-5c6dcfe9579e.mp3</guid>
       <itunes:duration>10:49</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
