@@ -6,9 +6,9 @@
     <description>Melek'le İngiltere'de günlük hayat, yollar, kanunlar ve kurallar. Yapay zekâ sunucu Melek anlatıyor.</description>
     <language>tr</language>
     <atom:link href="https://cdn.jsdelivr.net/gh/cetinwinn-maker/podcast-feeds@main/melek-ingiltere-gunlugu.xml" rel="self" type="application/rss+xml"/>
-    <itunes:author>Cetin Tonbul</itunes:author>
+    <itunes:author>Melek</itunes:author>
     <itunes:owner>
-      <itunes:name>Cetin Tonbul</itunes:name>
+      <itunes:name>Melek</itunes:name>
       <itunes:email>cetinwinn@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:image href="https://cdn.jsdelivr.net/gh/cetinwinn-maker/podcast-feeds@main/cover-melek.jpg"/>
