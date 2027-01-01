@@ -6,9 +6,9 @@
     <description>Dershanem Cepte podcasti: yapay zekâ öğretmenli online YKS dershanesi üzerine bölümler — ders çalışma yöntemleri, soru bankası kalitesi ve eğitimde teknoloji.</description>
     <language>tr</language>
     <atom:link href="https://cdn.jsdelivr.net/gh/cetinwinn-maker/podcast-feeds@main/dershanem-cepte.xml" rel="self" type="application/rss+xml"/>
-    <itunes:author>Cetin Tonbul</itunes:author>
+    <itunes:author>Dershanem Cepte</itunes:author>
     <itunes:owner>
-      <itunes:name>Cetin Tonbul</itunes:name>
+      <itunes:name>Dershanem Cepte</itunes:name>
       <itunes:email>cetinwinn@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:image href="https://cdn.jsdelivr.net/gh/cetinwinn-maker/podcast-feeds@main/cover-dershanem.jpg"/>
