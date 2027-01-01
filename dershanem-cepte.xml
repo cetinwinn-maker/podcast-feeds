@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Dershanem Cepte</title>
+    <link>https://dershanemcepte.com</link>
+    <description>Dershanem Cepte podcasti: yapay zekâ öğretmenli online YKS dershanesi üzerine bölümler — ders çalışma yöntemleri, soru bankası kalitesi ve eğitimde teknoloji.</description>
+    <language>tr</language>
+    <atom:link href="https://cdn.jsdelivr.net/gh/cetinwinn-maker/podcast-feeds@main/dershanem-cepte.xml" rel="self" type="application/rss+xml"/>
+    <itunes:author>Cetin Tonbul</itunes:author>
+    <itunes:owner>
+      <itunes:name>Cetin Tonbul</itunes:name>
+      <itunes:email>cetinwinn@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://cdn.jsdelivr.net/gh/cetinwinn-maker/podcast-feeds@main/cover-dershanem.jpg"/>
+    <image>
+      <url>https://cdn.jsdelivr.net/gh/cetinwinn-maker/podcast-feeds@main/cover-dershanem.jpg</url>
+      <title>Dershanem Cepte</title>
+      <link>https://dershanemcepte.com</link>
+    </image>
+    <itunes:category text="Education"/>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Bir Dershane Öğretmeni Anlatıyor: Dershaneler ve Teknoloji</title>
+      <description>Melek, dershane öğretmeni Mert Hocam ile konuşuyor: öğrencilerin yolda kaybettiği saatler, otobüs masrafı, otuz kırk kişilik sınıflarda bölünen ilgi ve sorulamayan sorular; teknolojinin ve Dershanem Cepte'nin bunlara cevabı.</description>
+      <pubDate>Fri, 01 Jan 2027 16:47:50 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1450604918130275/97711aac-0975-46d7-ac9a-639d13aae7e4/ep-d8c60dbd-33ae-49ae-8296-9fb62b1a7651.mp3" length="6666212" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://muse.ai/podcasts/media/1450604918130275/97711aac-0975-46d7-ac9a-639d13aae7e4/ep-d8c60dbd-33ae-49ae-8296-9fb62b1a7651.mp3</guid>
+      <itunes:duration>6:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>500 Bin Soru Gerçek mi? Soru Bankasında Sayı mı Önemli, Kalite mi?</title>
+      <description>Melek, YKS hazırlık piyasasındaki dev soru sayılarını inceliyor: bu sayılar nasıl hesaplanıyor, neden pazarlama sayısı sayılır ve bir soru bankasında kaliteyi ne belirler? Dershanem Cepte'nin tek tek sayılarak doğrulanmış gerçek soru sayılarıyla.</description>
+      <pubDate>Mon, 28 Dec 2026 08:29:19 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1450604918130275/97711aac-0975-46d7-ac9a-639d13aae7e4/ep-ae806823-a845-40fb-84f0-d671b8d85776.mp3" length="10693220" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://muse.ai/podcasts/media/1450604918130275/97711aac-0975-46d7-ac9a-639d13aae7e4/ep-ae806823-a845-40fb-84f0-d671b8d85776.mp3</guid>
+      <itunes:duration>11:07</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dershanem Cepte: Yapay Zekâ Dershanesi ve Büyüme Ortakları</title>
+      <description>Dershanem Cepte tanıtımı: yapay zekâ öğretmenli online dershane, üç dersten canlı soru demosu, Günlük Karışık Soru sistemi ve Büyüme Ortakları — kim getirirse getirsin, öğrenci üye kaldıkça her ay 400 TL; tek fiyat, tek seviye, herkese açık. Devlet memuru öğretmenler için kurum kurallarını kontrol etme hatırlatması da var.</description>
+      <pubDate>Mon, 28 Dec 2026 01:33:59 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1450604918130275/97711aac-0975-46d7-ac9a-639d13aae7e4/ep-ef5e0dab-7388-4226-ba97-a6c57092fe94.mp3" length="12727652" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://muse.ai/podcasts/media/1450604918130275/97711aac-0975-46d7-ac9a-639d13aae7e4/ep-ef5e0dab-7388-4226-ba97-a6c57092fe94.mp3</guid>
+      <itunes:duration>13:14</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
